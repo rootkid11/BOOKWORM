@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #2C3930;
+}
+
+header{
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+    margin: 20px;
+    width: 400px;
+}
+
+header div h2{
+    font-family: "Great Vibes", cursive;
+    font-size: 50px;
+    font-weight: bold;
+    font-style: normal;
+    color: white;
+}
+
+header div img{
+    height: 90px;
+    width: 90px;
+}
+
+.form-box{
+    position: relative;
+    padding: 20px;
+    width: 750px;
+    height: 480px;
+    background:#DCD7C9;
+    border: 5px solid #A27B5C;
+    /* position: absolute; */
+    /* top: 0; */
+    /* width: 50%; */
+    /* height: 100%; */
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+}
+
+.form-box h1{
+    font-size: 32px;
+    font-weight: bold;
+    color: #2C3930;
+    text-align: center;
+}
+
+.form-box .input-box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+    position: relative;
+    width: 100%;
+    height: 25%;
+    background-color: transparent;
+}
+.input-box .input-box-ind{
+    margin: 20px;
+    position: relative;
+    width: 50%;
+    height: 100%;
+}
+
+
+.input-box input{
+    font-size: 20px;
+    padding: 0px;
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid #2C3930;
+}
+
+.input-box label{
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-10%);
+    font-size: 16px;
+    color: #A27B5C;
+    font-weight: bold;
+    pointer-events: none;
+    transition: .5s;
+}
+
+.input-box input:focus~label,
+.input-box input:valid~label{
+    top: -5px;
+    color: #2C3930;
+}
+
+.input-box i{
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    font-size: 18px;
+    color: #A27B5C;
+}
+
+.btn{
+    margin-top: 50px;
+    position: relative;
+    width: 100%;
+    height: 45px;
+    background: transparent;
+    border: 2px solid #2C3930;
+    outline: none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 16px;
+    color: #A27B5C;
+    font-weight: 600;
+}
+
+.form-box .logreg-link{
+    font-size: 14.5px;
+    color: #A27B5C;
+    text-align: center;
+    margin: 20px 0 10px;
+}
+
+.logreg-link p a{
+    color: #2C3930;
+    text-decoration: none;
+    font-weight: 600;    
+}
+
+.logreg-link p a:hover{
+    text-decoration: underline;
+}

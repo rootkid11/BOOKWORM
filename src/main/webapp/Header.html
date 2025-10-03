@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+	<link rel="icon" type="image/png" href="Images/books.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Pacifico&display=swap" rel="stylesheet">
+<style type="text/css">
+body{
+	margin: 0px;
+    padding: 0px;
+    background-color: #DCD7C9;
+}
+/* Header CSS */
+header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 10px 40px;
+	background-color: #2C3930;
+	color: white;
+}
+
+.title {
+	padding: 0px 20px;
+	width: 270px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+header div a{
+	text-decoration: none;
+}
+
+header div a h2 {
+	color: white;
+	padding-top: 5px;
+	margin: 0;
+	font-size: 40px;
+	font-family: "Great Vibes", cursive;
+	font-weight: bold;
+	font-style: normal;
+}
+
+header div img {
+	height: 80px;
+	width: 80px;
+	padding: 0;
+}
+
+.navFeatures ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	gap: 20px;
+}
+
+.navFeatures ul li {
+	cursor: pointer;
+	font-size: 22px;
+}
+
+.navFeatures ul li a {
+	color: white;
+	text-decoration: none;
+}
+
+.navFeatures ul li a i {
+	font-size: 20px;
+}
+
+/* Optional: Change li color on hover */
+.navFeatures ul li:hover, .navFeatures ul li a:hover {
+	color: #A27B5C;
+}
+</style>
+</head>
+<body>
+	<header>
+		<div class="title">
+			<img src="Images/books.png" alt="">
+			<a href="Home.jsp"><h2>BooksStall</h2></a>
+		</div>
+		<div class="navFeatures">
+			<ul>
+				<li><a href="BookSuggestionServlet">Books</a></li>
+                <li><a href="Authors.jsp">Authors</a></li>
+                <li><a href="Categories.jsp">Category</a></li>
+                <li><a href="About-Us.jsp">About-Us</a></li>
+                <li><a href="loginform.jsp"><i class="fa-solid fa-user"></i></a></li>
+			</ul>
+		</div>
+	</header>
+</body>
+</html>
